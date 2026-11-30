@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-30",
+  "posts": [
+    {
+      "slot": "morning",
+      "item_id": "EP-EN-51a",
+      "type": "quote_reel",
+      "how": "quote",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "This is what real Stoicism sounds like.",
+      "caption": "How many hours did you waste today? One number, be honest.\nShare it with someone who's going through it.\n\nThis is what real Stoicism sounds like.\n\n“…remember that now is the contest, now are the Olympic games, and they cannot be deferred…”\n— Epictetus, Enchiridion 51\n\nSend this to someone who needs it today.\n\n#stoicism #stoic #epictetus #philosophy #discipline #wisdom",
+      "first_comment": "Epictetus on time: what's one thing you'll stop putting off this week?"
+    },
+    {
+      "slot": "midday",
+      "item_id": "SE-SL-04a",
+      "type": "story_reel",
+      "how": "story",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Read this slowly.",
+      "caption": "Seneca or Marcus: who do you read more? One word.\nShare it with someone who's going through it.\n\nRead this slowly.\n\n— Seneca, On the Shortness of Life 4\nFull passage in the video.\n\nWhich line hit hardest? Comment below.\n\n#stoicism #stoic #seneca #mindset #philosophy #selfimprovement",
+      "first_comment": "Which line from Seneca hit hardest? Quote it below."
+    },
+    {
+      "slot": "midday_static",
+      "item_id": "MA-05-20a",
+      "type": "quote_reel",
+      "how": "quote_or_passage",
+      "formats": [
+        "instagram_carousel",
+        "facebook_carousel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": null,
+      "caption": null,
+      "first_comment": null
+    },
+    {
+      "slot": "evening",
+      "item_id": "MA-02-14a",
+      "type": "passage_reel",
+      "how": "passage",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Nearly 2,000 years old. Still true.",
+      "caption": "How many hours did you waste today? One number, be honest.\nSave it for when you need it.\n\nNearly 2,000 years old. Still true.\n\n— Marcus Aurelius, Meditations 2.14\nFull passage in the video.\n\nSave this. You'll need it.\n\n#stoicism #stoic #marcusaurelius #mindset #discipline #selfimprovement",
+      "first_comment": "Marcus Aurelius on time: what's one thing you'll stop putting off this week?"
+    }
+  ],
+  "history_rows": [
+    {
+      "date": "2026-11-30",
+      "slot": "morning",
+      "item_id": "EP-EN-51a",
+      "group": "EP-EN-51b",
+      "author": "Epictetus",
+      "hook_id": "h12",
+      "cta_id": "c01",
+      "how": "quote"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "midday",
+      "item_id": "SE-SL-04a",
+      "group": "SE-SL-04a",
+      "author": "Seneca",
+      "hook_id": "h10",
+      "cta_id": "c03",
+      "how": "story"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "midday_static",
+      "item_id": "MA-05-20a",
+      "group": "MA-05-20",
+      "author": "Marcus Aurelius",
+      "hook_id": null,
+      "cta_id": null,
+      "how": "quote_or_passage"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "evening",
+      "item_id": "MA-02-14a",
+      "group": "MA-02-14a",
+      "author": "Marcus Aurelius",
+      "hook_id": "h11",
+      "cta_id": "c02",
+      "how": "passage"
+    }
+  ],
+  "phase": "full_library",
+  "day_n": 61
+}
