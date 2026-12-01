@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-01",
+  "posts": [
+    {
+      "slot": "morning",
+      "item_id": "SE-SL-08b",
+      "type": "quote_reel",
+      "how": "quote",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Stop scrolling for ten seconds.",
+      "caption": "One number: how many days do you think you have left to waste?\nSave it for when you need it.\n\nStop scrolling for ten seconds.\n\n“Why! you are busy, but life is hurrying on: death will be here some time or other, and you must attend to him, whether you will or no.”\n— Seneca, On the Shortness of Life 8\n\nWhich line hit hardest? Comment below.\n\n#stoicism #stoic #seneca #mindset #philosophy #wisdom",
+      "first_comment": "Seneca on time: what's one thing you'll stop putting off this week?"
+    },
+    {
+      "slot": "midday",
+      "item_id": "EP-FR-174a",
+      "type": "story_reel",
+      "how": "story",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "This is what real Stoicism sounds like.",
+      "caption": "One word to sum up your day so far?\nTag someone who needs this today.\n\nThis is what real Stoicism sounds like.\n\n— Epictetus, Fragment 174 (attrib.)\nFull passage in the video.\n\nSave this. You'll need it.\n\n#stoicism #stoic #epictetus #selfimprovement #wisdom #discipline",
+      "first_comment": "Epictetus wrote this ~2,000 years ago. Does it still hold up for you? One word."
+    },
+    {
+      "slot": "midday_static",
+      "item_id": "MA-06-22",
+      "type": "quote_reel",
+      "how": "quote_or_passage",
+      "formats": [
+        "instagram_post",
+        "instagram_story",
+        "facebook_post",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": null,
+      "caption": null,
+      "first_comment": null
+    },
+    {
+      "slot": "evening",
+      "item_id": "EP-EN-20",
+      "type": "passage_reel",
+      "how": "passage",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "You needed to hear this today.",
+      "caption": "Who tested your patience today? One word.\nSave it for when you need it.\n\nYou needed to hear this today.\n\n— Epictetus, Enchiridion 20\nFull passage in the video.\n\nFollow for real Stoic wisdom, daily.\n\n#stoicism #stoic #epictetus #philosophy #discipline #wisdom",
+      "first_comment": "Epictetus on other people: who is the hardest person to stay calm around?"
+    }
+  ],
+  "history_rows": [
+    {
+      "date": "2026-12-01",
+      "slot": "morning",
+      "item_id": "SE-SL-08b",
+      "group": "SE-SL-08c",
+      "author": "Seneca",
+      "hook_id": "h13",
+      "cta_id": "c03",
+      "how": "quote"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "midday",
+      "item_id": "EP-FR-174a",
+      "group": "EP-FR-174a",
+      "author": "Epictetus",
+      "hook_id": "h12",
+      "cta_id": "c02",
+      "how": "story"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "midday_static",
+      "item_id": "MA-06-22",
+      "group": "MA-06-22",
+      "author": "Marcus Aurelius",
+      "hook_id": null,
+      "cta_id": null,
+      "how": "quote_or_passage"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "evening",
+      "item_id": "EP-EN-20",
+      "group": "EP-EN-20a",
+      "author": "Epictetus",
+      "hook_id": "h14",
+      "cta_id": "c04",
+      "how": "passage"
+    }
+  ],
+  "phase": "full_library",
+  "day_n": 62
+}
