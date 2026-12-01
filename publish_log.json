@@ -9949,11 +9949,11 @@
   "midday_static": {
    "instagram_carousel": {
     "status": "failed",
-    "attempts": 9,
+    "attempts": 10,
     "detail": {
      "error": "publish_failed"
     },
-    "last_attempt": "2026-11-30T23:59:57.758234+00:00"
+    "last_attempt": "2026-12-01T00:31:11.069016+00:00"
    },
    "facebook_carousel": {
     "status": "ok",
