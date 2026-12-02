@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-02",
+  "posts": [
+    {
+      "slot": "morning",
+      "item_id": "SD-PM-53",
+      "type": "quote_reel",
+      "how": "quote",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Stop scrolling for ten seconds.",
+      "caption": "Seneca or Marcus: who do you read more? One word.\nTag someone who needs this today.\n\nStop scrolling for ten seconds.\n\n“Many men spend their lives in exactly the same fashion, which one may call a state of restless indolence.”\n— Seneca, On Peace of Mind 12\n\nSend this to someone who needs it today.\n\n#stoicism #stoic #seneca #motivation #discipline #philosophy",
+      "first_comment": "Which line from Seneca hit hardest? Quote it below."
+    },
+    {
+      "slot": "midday",
+      "item_id": "EP-DI-2.2a",
+      "type": "story_reel",
+      "how": "story",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Read this slowly.",
+      "caption": "Rate your day so far, 1 to 10.\nSave it for when you need it.\n\nRead this slowly.\n\n— Epictetus, Discourses 2.2\nFull passage in the video.\n\nFollow for real Stoic wisdom, daily.\n\n#stoicism #stoic #epictetus #discipline #philosophy #mindset",
+      "first_comment": "Which line from Epictetus hit hardest? Quote it below."
+    },
+    {
+      "slot": "midday_static",
+      "item_id": "MA-04-49",
+      "type": "passage_reel",
+      "how": "quote_or_passage",
+      "formats": [
+        "instagram_carousel",
+        "facebook_carousel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": null,
+      "caption": null,
+      "first_comment": null
+    },
+    {
+      "slot": "evening",
+      "item_id": "SE-SL-08c",
+      "type": "passage_reel",
+      "how": "passage",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "This is what real Stoicism sounds like.",
+      "caption": "How many hours did you waste today? One number, be honest.\nTag someone who needs this today.\n\nThis is what real Stoicism sounds like.\n\n— Seneca, On the Shortness of Life 8\nFull passage in the video.\n\nWhich line hit hardest? Comment below.\n\n#stoicism #stoic #seneca #motivation #wisdom #philosophy",
+      "first_comment": "Seneca on time: what's one thing you'll stop putting off this week?"
+    }
+  ],
+  "history_rows": [
+    {
+      "date": "2026-12-02",
+      "slot": "morning",
+      "item_id": "SD-PM-53",
+      "group": "SD-PM-53",
+      "author": "Seneca",
+      "hook_id": "h13",
+      "cta_id": "c01",
+      "how": "quote"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "midday",
+      "item_id": "EP-DI-2.2a",
+      "group": "EP-DI-2.2a",
+      "author": "Epictetus",
+      "hook_id": "h10",
+      "cta_id": "c04",
+      "how": "story"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "midday_static",
+      "item_id": "MA-04-49",
+      "group": "MA-04-49",
+      "author": "Marcus Aurelius",
+      "hook_id": null,
+      "cta_id": null,
+      "how": "quote_or_passage"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "evening",
+      "item_id": "SE-SL-08c",
+      "group": "SE-SL-08c",
+      "author": "Seneca",
+      "hook_id": "h12",
+      "cta_id": "c03",
+      "how": "passage"
+    }
+  ],
+  "phase": "full_library",
+  "day_n": 63
+}
