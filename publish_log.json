@@ -10299,11 +10299,11 @@
    },
    "instagram_story": {
     "status": "failed",
-    "attempts": 3,
+    "attempts": 4,
     "detail": {
      "error": "publish_failed"
     },
-    "last_attempt": "2026-12-03T02:32:06.895250+00:00"
+    "last_attempt": "2026-12-03T03:01:09.191095+00:00"
    },
    "facebook_story": {
     "status": "ok",
