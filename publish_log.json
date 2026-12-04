@@ -10445,11 +10445,11 @@
    },
    "instagram_story": {
     "status": "failed",
-    "attempts": 5,
+    "attempts": 6,
     "detail": {
      "error": "publish_failed"
     },
-    "last_attempt": "2026-12-04T03:31:28.950339+00:00"
+    "last_attempt": "2026-12-04T04:01:36.038346+00:00"
    },
    "facebook_story": {
     "status": "ok",
