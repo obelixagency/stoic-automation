@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-05",
+  "posts": [
+    {
+      "slot": "morning",
+      "item_id": "SE-L72-c",
+      "type": "quote_reel",
+      "how": "quote",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Read this slowly.",
+      "caption": "Type YES if you needed this today.\nTag someone who needs this today.\n\nRead this slowly.\n\n“But the study of philosophy is not to be postponed until you have leisure; everything else is to be neglected in order that we may attend to philosophy…”\n— Seneca, Letter 72.3\n\nFollow for real Stoic wisdom, daily.\n\n#stoicism #stoic #seneca #philosophy #discipline #selfimprovement",
+      "first_comment": "Which line from Seneca hit hardest? Quote it below."
+    },
+    {
+      "slot": "midday",
+      "item_id": "EP-DI-2.2a",
+      "type": "story_reel",
+      "how": "story",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Stop scrolling for ten seconds.",
+      "caption": "One word to sum up your day so far?\nTag someone who needs this today.\n\nStop scrolling for ten seconds.\n\n— Epictetus, Discourses 2.2\nFull passage in the video.\n\nSend this to someone who needs it today.\n\n#stoicism #stoic #epictetus #selfimprovement #discipline #mindset",
+      "first_comment": "Which line from Epictetus hit hardest? Quote it below."
+    },
+    {
+      "slot": "midday_static",
+      "item_id": "MA-06-52",
+      "type": "quote_reel",
+      "how": "quote_or_passage",
+      "formats": [
+        "instagram_post",
+        "instagram_story",
+        "facebook_post",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": null,
+      "caption": null,
+      "first_comment": null
+    },
+    {
+      "slot": "evening",
+      "item_id": "MA-02-01",
+      "type": "passage_reel",
+      "how": "passage",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "This is what real Stoicism sounds like.",
+      "caption": "Rate your patience today, 1 to 10.\nTag someone who needs this today.\n\nThis is what real Stoicism sounds like.\n\n— Marcus Aurelius, Meditations 2.1\nFull passage in the video.\n\nSave this. You'll need it.\n\n#stoicism #stoic #marcusaurelius #wisdom #motivation #selfimprovement",
+      "first_comment": "Marcus Aurelius on other people: who is the hardest person to stay calm around?"
+    }
+  ],
+  "history_rows": [
+    {
+      "date": "2026-12-05",
+      "slot": "morning",
+      "item_id": "SE-L72-c",
+      "group": "SE-L72-c",
+      "author": "Seneca",
+      "hook_id": "h10",
+      "cta_id": "c04",
+      "how": "quote"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "midday",
+      "item_id": "EP-DI-2.2a",
+      "group": "EP-DI-2.2a",
+      "author": "Epictetus",
+      "hook_id": "h13",
+      "cta_id": "c01",
+      "how": "story"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "midday_static",
+      "item_id": "MA-06-52",
+      "group": "MA-06-52",
+      "author": "Marcus Aurelius",
+      "hook_id": null,
+      "cta_id": null,
+      "how": "quote_or_passage"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "evening",
+      "item_id": "MA-02-01",
+      "group": "MA-02-01",
+      "author": "Marcus Aurelius",
+      "hook_id": "h12",
+      "cta_id": "c02",
+      "how": "passage"
+    }
+  ],
+  "phase": "full_library",
+  "day_n": 66
+}
