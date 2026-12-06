@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-06",
+  "posts": [
+    {
+      "slot": "morning",
+      "item_id": "SE-SL-08b",
+      "type": "quote_reel",
+      "how": "quote",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Read this slowly.",
+      "caption": "How many hours did you waste today? One number, be honest.\nShare it with someone who's going through it.\n\nRead this slowly.\n\n“Why! you are busy, but life is hurrying on: death will be here some time or other, and you must attend to him, whether you will or no.”\n— Seneca, On the Shortness of Life 8\n\nSend this to someone who needs it today.\n\n#stoicism #stoic #seneca #discipline #mindset #motivation",
+      "first_comment": "Seneca on time: what's one thing you'll stop putting off this week?"
+    },
+    {
+      "slot": "midday",
+      "item_id": "EP-DI-1.24c",
+      "type": "story_reel",
+      "how": "story",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Most people will scroll past this. Don't.",
+      "caption": "One word for what's on your mind right now?\nShare it with someone who's going through it.\n\nMost people will scroll past this. Don't.\n\n— Epictetus, Discourses 1.24\nFull passage in the video.\n\nSave this. You'll need it.\n\n#stoicism #stoic #epictetus #wisdom #philosophy #selfimprovement",
+      "first_comment": "Epictetus on worry: what's one thing you're overthinking today?"
+    },
+    {
+      "slot": "midday_static",
+      "item_id": "MA-12-04",
+      "type": "passage_reel",
+      "how": "quote_or_passage",
+      "formats": [
+        "instagram_carousel",
+        "facebook_carousel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": null,
+      "caption": null,
+      "first_comment": null
+    },
+    {
+      "slot": "evening",
+      "item_id": "SE-L24-k",
+      "type": "passage_reel",
+      "how": "passage",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "You needed to hear this today.",
+      "caption": "How many hours did you waste today? One number, be honest.\nTag someone who needs this today.\n\nYou needed to hear this today.\n\n— Seneca, Letter 24\nFull passage in the video.\n\nFollow for real Stoic wisdom, daily.\n\n#stoicism #stoic #seneca #discipline #wisdom #selfimprovement",
+      "first_comment": "Seneca on time: what's one thing you'll stop putting off this week?"
+    }
+  ],
+  "history_rows": [
+    {
+      "date": "2026-12-06",
+      "slot": "morning",
+      "item_id": "SE-SL-08b",
+      "group": "SE-SL-08c",
+      "author": "Seneca",
+      "hook_id": "h10",
+      "cta_id": "c01",
+      "how": "quote"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "midday",
+      "item_id": "EP-DI-1.24c",
+      "group": "EP-DI-1.24c",
+      "author": "Epictetus",
+      "hook_id": "h09",
+      "cta_id": "c02",
+      "how": "story"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "midday_static",
+      "item_id": "MA-12-04",
+      "group": "MA-12-04",
+      "author": "Marcus Aurelius",
+      "hook_id": null,
+      "cta_id": null,
+      "how": "quote_or_passage"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "evening",
+      "item_id": "SE-L24-k",
+      "group": "SE-L24-m",
+      "author": "Seneca",
+      "hook_id": "h14",
+      "cta_id": "c04",
+      "how": "passage"
+    }
+  ],
+  "phase": "full_library",
+  "day_n": 67
+}
