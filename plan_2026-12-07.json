@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-07",
+  "posts": [
+    {
+      "slot": "morning",
+      "item_id": "SE-SL-03d",
+      "type": "quote_reel",
+      "how": "quote",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Stop scrolling for ten seconds.",
+      "caption": "One number: how many days do you think you have left to waste?\nSave it for when you need it.\n\nStop scrolling for ten seconds.\n\n“How late it is to begin life just when we have to be leaving it!”\n— Seneca, On the Shortness of Life 3\n\nWhich line hit hardest? Comment below.\n\n#stoicism #stoic #seneca #motivation #wisdom #mindset",
+      "first_comment": "Seneca on time: what's one thing you'll stop putting off this week?"
+    },
+    {
+      "slot": "midday",
+      "item_id": "EP-DI-1.1c",
+      "type": "story_reel",
+      "how": "story",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Nearly 2,000 years old. Still true.",
+      "caption": "Rate how your week is going, 1 to 10.\nSave it for when you need it.\n\nNearly 2,000 years old. Still true.\n\n— Epictetus, Discourses 1.1\nFull passage in the video.\n\nFollow for real Stoic wisdom, daily.\n\n#stoicism #stoic #epictetus #wisdom #discipline #mindset",
+      "first_comment": "Epictetus on hardship: what's the toughest thing you've gotten through?"
+    },
+    {
+      "slot": "midday_static",
+      "item_id": "MA-06-02a",
+      "type": "quote_reel",
+      "how": "quote_or_passage",
+      "formats": [
+        "instagram_post",
+        "instagram_story",
+        "facebook_post",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": null,
+      "caption": null,
+      "first_comment": null
+    },
+    {
+      "slot": "evening",
+      "item_id": "SE-L24-f",
+      "type": "passage_reel",
+      "how": "passage",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "You needed to hear this today.",
+      "caption": "Calm or loud: how is your mind today? One word.\nSave it for when you need it.\n\nYou needed to hear this today.\n\n— Seneca, Letter 24\nFull passage in the video.\n\nSave this. You'll need it.\n\n#stoicism #stoic #seneca #motivation #philosophy #mindset",
+      "first_comment": "Seneca on worry: what's one thing you're overthinking today?"
+    }
+  ],
+  "history_rows": [
+    {
+      "date": "2026-12-07",
+      "slot": "morning",
+      "item_id": "SE-SL-03d",
+      "group": "SE-SL-03e",
+      "author": "Seneca",
+      "hook_id": "h13",
+      "cta_id": "c03",
+      "how": "quote"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "midday",
+      "item_id": "EP-DI-1.1c",
+      "group": "EP-DI-1.1c",
+      "author": "Epictetus",
+      "hook_id": "h11",
+      "cta_id": "c04",
+      "how": "story"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "midday_static",
+      "item_id": "MA-06-02a",
+      "group": "MA-06-02a",
+      "author": "Marcus Aurelius",
+      "hook_id": null,
+      "cta_id": null,
+      "how": "quote_or_passage"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "evening",
+      "item_id": "SE-L24-f",
+      "group": "SE-L24-g",
+      "author": "Seneca",
+      "hook_id": "h14",
+      "cta_id": "c02",
+      "how": "passage"
+    }
+  ],
+  "phase": "full_library",
+  "day_n": 68
+}
