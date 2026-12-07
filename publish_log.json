@@ -10807,11 +10807,11 @@
    },
    "instagram_story": {
     "status": "failed",
-    "attempts": 16,
+    "attempts": 17,
     "detail": {
      "error": "publish_failed"
     },
-    "last_attempt": "2026-12-07T04:01:04.704783+00:00"
+    "last_attempt": "2026-12-07T04:31:12.680072+00:00"
    },
    "facebook_story": {
     "status": "ok",
