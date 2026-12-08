@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-08",
+  "posts": [
+    {
+      "slot": "morning",
+      "item_id": "SD-PM-51",
+      "type": "quote_reel",
+      "how": "quote",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Stop scrolling for ten seconds.",
+      "caption": "Seneca or Marcus: who do you read more? One word.\nShare it with someone who's going through it.\n\nStop scrolling for ten seconds.\n\n“They move uselessly and without any plan, just like ants crawling over bushes, which creep up to the top and then down to the bottom again without gaining anything.”\n— Seneca, On Peace of Mind 12\n\nWhich line hit hardest? Comment below.\n\n#stoicism #stoic #seneca #discipline #philosophy #motivation",
+      "first_comment": "Which line from Seneca hit hardest? Quote it below."
+    },
+    {
+      "slot": "midday",
+      "item_id": "EP-DI-1.1c",
+      "type": "story_reel",
+      "how": "story",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Read this slowly.",
+      "caption": "Rate how your week is going, 1 to 10.\nSave it for when you need it.\n\nRead this slowly.\n\n— Epictetus, Discourses 1.1\nFull passage in the video.\n\nSave this. You'll need it.\n\n#stoicism #stoic #epictetus #philosophy #wisdom #motivation",
+      "first_comment": "Epictetus on hardship: what's the toughest thing you've gotten through?"
+    },
+    {
+      "slot": "midday_static",
+      "item_id": "MA-11-05a",
+      "type": "quote_reel",
+      "how": "quote_or_passage",
+      "formats": [
+        "instagram_post",
+        "instagram_story",
+        "facebook_post",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": null,
+      "caption": null,
+      "first_comment": null
+    },
+    {
+      "slot": "evening",
+      "item_id": "SE-L05-f",
+      "type": "passage_reel",
+      "how": "passage",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "This is what real Stoicism sounds like.",
+      "caption": "One word for what's on your mind right now?\nTag someone who needs this today.\n\nThis is what real Stoicism sounds like.\n\n— Seneca, Letter 5.8-5.9\nFull passage in the video.\n\nFollow for real Stoic wisdom, daily.\n\n#stoicism #stoic #seneca #motivation #wisdom #philosophy",
+      "first_comment": "Seneca on worry: what's one thing you're overthinking today?"
+    }
+  ],
+  "history_rows": [
+    {
+      "date": "2026-12-08",
+      "slot": "morning",
+      "item_id": "SD-PM-51",
+      "group": "SD-PM-53",
+      "author": "Seneca",
+      "hook_id": "h13",
+      "cta_id": "c03",
+      "how": "quote"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "midday",
+      "item_id": "EP-DI-1.1c",
+      "group": "EP-DI-1.1c",
+      "author": "Epictetus",
+      "hook_id": "h10",
+      "cta_id": "c02",
+      "how": "story"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "midday_static",
+      "item_id": "MA-11-05a",
+      "group": "MA-11-05a",
+      "author": "Marcus Aurelius",
+      "hook_id": null,
+      "cta_id": null,
+      "how": "quote_or_passage"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "evening",
+      "item_id": "SE-L05-f",
+      "group": "SE-L05-g",
+      "author": "Seneca",
+      "hook_id": "h12",
+      "cta_id": "c04",
+      "how": "passage"
+    }
+  ],
+  "phase": "full_library",
+  "day_n": 69
+}
