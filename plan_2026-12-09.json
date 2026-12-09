@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-09",
+  "posts": [
+    {
+      "slot": "morning",
+      "item_id": "MA-12-06",
+      "type": "quote_reel",
+      "how": "quote",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "You needed to hear this today.",
+      "caption": "Type YES if you needed this today.\nSave it for when you need it.\n\nYou needed to hear this today.\n\n“Practise thyself even in the things which thou despairest of accomplishing. For even the left hand, which is ineffectual for all other things for want of practice, holds the bridle more vigorously than the right hand; for it has been practised in this.”\n— Marcus Aurelius, Meditations 12.6\n\nFollow for real Stoic wisdom, daily.\n\n#stoicism #stoic #marcusaurelius #motivation #mindset #philosophy",
+      "first_comment": "Which line from Marcus Aurelius hit hardest? Quote it below."
+    },
+    {
+      "slot": "midday",
+      "item_id": "EP-DI-1.18b",
+      "type": "story_reel",
+      "how": "story",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Epictetus was a slave. This is what he taught.",
+      "caption": "Rate your patience today, 1 to 10.\nShare it with someone who's going through it.\n\nEpictetus was a slave. This is what he taught.\n\n— Epictetus, Discourses 1.18\nFull passage in the video.\n\nWhich line hit hardest? Comment below.\n\n#stoicism #stoic #epictetus #motivation #philosophy #wisdom",
+      "first_comment": "Epictetus on other people: who is the hardest person to stay calm around?"
+    },
+    {
+      "slot": "midday_static",
+      "item_id": "SE-L96-d",
+      "type": "quote_reel",
+      "how": "quote_or_passage",
+      "formats": [
+        "instagram_post",
+        "instagram_story",
+        "facebook_post",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": null,
+      "caption": null,
+      "first_comment": null
+    },
+    {
+      "slot": "evening",
+      "item_id": "MA-07-26",
+      "type": "passage_reel",
+      "how": "passage",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Read this if people are testing your patience today.",
+      "caption": "Who tested your patience today? One word.\nSave it for when you need it.\n\nRead this if people are testing your patience today.\n\n— Marcus Aurelius, Meditations 7.26\nFull passage in the video.\n\nSave this. You'll need it.\n\n#stoicism #stoic #marcusaurelius #motivation #selfimprovement #philosophy",
+      "first_comment": "Marcus Aurelius on other people: who is the hardest person to stay calm around?"
+    }
+  ],
+  "history_rows": [
+    {
+      "date": "2026-12-09",
+      "slot": "morning",
+      "item_id": "MA-12-06",
+      "group": "MA-12-06",
+      "author": "Marcus Aurelius",
+      "hook_id": "h14",
+      "cta_id": "c04",
+      "how": "quote"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "midday",
+      "item_id": "EP-DI-1.18b",
+      "group": "EP-DI-1.18b",
+      "author": "Epictetus",
+      "hook_id": "h04",
+      "cta_id": "c03",
+      "how": "story"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "midday_static",
+      "item_id": "SE-L96-d",
+      "group": "SE-L96-d",
+      "author": "Seneca",
+      "hook_id": null,
+      "cta_id": null,
+      "how": "quote_or_passage"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "evening",
+      "item_id": "MA-07-26",
+      "group": "MA-07-26",
+      "author": "Marcus Aurelius",
+      "hook_id": "h05",
+      "cta_id": "c02",
+      "how": "passage"
+    }
+  ],
+  "phase": "full_library",
+  "day_n": 70
+}
