@@ -5,13 +5,13 @@ Auto-generated every watchdog run. Only videos at least 3 days old are counted. 
 | Platform | Slot | Videos | Median views | Mean views | Total views |
 |---|---|---|---|---|---|
 | facebook_reel | evening | 70 | 0 | 0 | 0 |
-| facebook_reel | morning | 69 | 0 | 0 | 4 |
+| facebook_reel | morning | 70 | 0 | 0 | 4 |
 | instagram_reel | evening | 60 | 52 | 55 | 3295 |
-| instagram_reel | morning | 49 | 63 | 75 | 3695 |
+| instagram_reel | morning | 50 | 64 | 76 | 3809 |
 
 ## By content type (median views, per platform)
 
-- instagram_reel / quote_reel: 63 (49 videos)
+- instagram_reel / quote_reel: 64 (50 videos)
 - instagram_reel / passage_reel: 52 (60 videos)
-- facebook_reel / quote_reel: 0 (69 videos)
+- facebook_reel / quote_reel: 0 (70 videos)
 - facebook_reel / passage_reel: 0 (70 videos)
