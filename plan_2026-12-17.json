@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-17",
+  "posts": [
+    {
+      "slot": "morning",
+      "item_id": "MA-08-22a",
+      "type": "quote_reel",
+      "how": "quote",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "The most powerful man in the Roman world, in his private journal:",
+      "caption": "How many hours did you waste today? One number, be honest.\nSave it for when you need it.\n\nThe most powerful man in the Roman world, in his private journal:\n\n“Thou sufferest this justly: for thou choosest rather to become good to-morrow than to be good to-day.”\n— Marcus Aurelius, Meditations 8.22\n\nWhich line hit hardest? Comment below.\n\n#stoicism #stoic #marcusaurelius #wisdom #selfimprovement #motivation",
+      "first_comment": "Marcus Aurelius on time: what's one thing you'll stop putting off this week?"
+    },
+    {
+      "slot": "midday",
+      "item_id": "SE-SL-04a",
+      "type": "story_reel",
+      "how": "story",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Most people will scroll past this. Don't.",
+      "caption": "Rate your day so far, 1 to 10.\nTag someone who needs this today.\n\nMost people will scroll past this. Don't.\n\n— Seneca, On the Shortness of Life 4\nFull passage in the video.\n\nSend this to someone who needs it today.\n\n#stoicism #stoic #seneca #discipline #philosophy #selfimprovement",
+      "first_comment": "Seneca wrote this ~2,000 years ago. Does it still hold up for you? One word."
+    },
+    {
+      "slot": "midday_static",
+      "item_id": "EP-FR-005",
+      "type": "quote_reel",
+      "how": "quote_or_passage",
+      "formats": [
+        "instagram_post",
+        "instagram_story",
+        "facebook_post",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": null,
+      "caption": null,
+      "first_comment": null
+    },
+    {
+      "slot": "evening",
+      "item_id": "SE-SL-03b",
+      "type": "passage_reel",
+      "how": "passage",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Read this slowly.",
+      "caption": "One number: how many days do you think you have left to waste?\nShare it with someone who's going through it.\n\nRead this slowly.\n\n— Seneca, On the Shortness of Life 3\nFull passage in the video.\n\nFollow for real Stoic wisdom, daily.\n\n#stoicism #stoic #seneca #motivation #discipline #selfimprovement",
+      "first_comment": "Seneca on time: what's one thing you'll stop putting off this week?"
+    }
+  ],
+  "history_rows": [
+    {
+      "date": "2026-12-17",
+      "slot": "morning",
+      "item_id": "MA-08-22a",
+      "group": "MA-08-22a",
+      "author": "Marcus Aurelius",
+      "hook_id": "h02",
+      "cta_id": "c03",
+      "how": "quote"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "midday",
+      "item_id": "SE-SL-04a",
+      "group": "SE-SL-04a",
+      "author": "Seneca",
+      "hook_id": "h09",
+      "cta_id": "c01",
+      "how": "story"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "midday_static",
+      "item_id": "EP-FR-005",
+      "group": "EP-FR-005",
+      "author": "Epictetus",
+      "hook_id": null,
+      "cta_id": null,
+      "how": "quote_or_passage"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "evening",
+      "item_id": "SE-SL-03b",
+      "group": "SE-SL-03b",
+      "author": "Seneca",
+      "hook_id": "h10",
+      "cta_id": "c04",
+      "how": "passage"
+    }
+  ],
+  "phase": "full_library",
+  "day_n": 78
+}
