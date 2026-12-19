@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-19",
+  "posts": [
+    {
+      "slot": "morning",
+      "item_id": "EP-EN-21",
+      "type": "quote_reel",
+      "how": "quote",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "You have less time than you think.",
+      "caption": "How many hours did you waste today? One number, be honest.\nSave it for when you need it.\n\nYou have less time than you think.\n\n“Let death and exile and every other thing which appears dreadful be daily before your eyes; but most of all death: and you will never think of anything mean nor will you desire anything extravagantly.”\n— Epictetus, Enchiridion 21\n\nSend this to someone who needs it today.\n\n#stoicism #stoic #epictetus #wisdom #discipline #motivation",
+      "first_comment": "Epictetus on time: what's one thing you'll stop putting off this week?"
+    },
+    {
+      "slot": "midday",
+      "item_id": "SE-SL-17a",
+      "type": "story_reel",
+      "how": "story",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "You needed to hear this today.",
+      "caption": "How many hours did you waste today? One number, be honest.\nSave it for when you need it.\n\nYou needed to hear this today.\n\n— Seneca, On the Shortness of Life 17\nFull passage in the video.\n\nSave this. You'll need it.\n\n#stoicism #stoic #seneca #mindset #selfimprovement #philosophy",
+      "first_comment": "Seneca on time: what's one thing you'll stop putting off this week?"
+    },
+    {
+      "slot": "midday_static",
+      "item_id": "MA-03-05a",
+      "type": "quote_reel",
+      "how": "quote_or_passage",
+      "formats": [
+        "instagram_post",
+        "instagram_story",
+        "facebook_post",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": null,
+      "caption": null,
+      "first_comment": null
+    },
+    {
+      "slot": "evening",
+      "item_id": "SE-L63-f",
+      "type": "passage_reel",
+      "how": "passage",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Seneca wrote this almost 2,000 years ago. It's about you.",
+      "caption": "How many hours did you waste today? One number, be honest.\nShare it with someone who's going through it.\n\nSeneca wrote this almost 2,000 years ago. It's about you.\n\n— Seneca, Letter 63.8\nFull passage in the video.\n\nWhich line hit hardest? Comment below.\n\n#stoicism #stoic #seneca #mindset #discipline #selfimprovement",
+      "first_comment": "Seneca on time: what's one thing you'll stop putting off this week?"
+    }
+  ],
+  "history_rows": [
+    {
+      "date": "2026-12-19",
+      "slot": "morning",
+      "item_id": "EP-EN-21",
+      "group": "EP-EN-21",
+      "author": "Epictetus",
+      "hook_id": "h08",
+      "cta_id": "c01",
+      "how": "quote"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "midday",
+      "item_id": "SE-SL-17a",
+      "group": "SE-SL-17a",
+      "author": "Seneca",
+      "hook_id": "h14",
+      "cta_id": "c02",
+      "how": "story"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "midday_static",
+      "item_id": "MA-03-05a",
+      "group": "MA-03-05a",
+      "author": "Marcus Aurelius",
+      "hook_id": null,
+      "cta_id": null,
+      "how": "quote_or_passage"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "evening",
+      "item_id": "SE-L63-f",
+      "group": "SE-L63-g",
+      "author": "Seneca",
+      "hook_id": "h03",
+      "cta_id": "c03",
+      "how": "passage"
+    }
+  ],
+  "phase": "full_library",
+  "day_n": 80
+}
