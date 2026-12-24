@@ -13365,11 +13365,11 @@
    },
    "instagram_story": {
     "status": "failed",
-    "attempts": 7,
+    "attempts": 8,
     "detail": {
      "error": "publish_failed"
     },
-    "last_attempt": "2026-12-24T04:30:58.669870+00:00"
+    "last_attempt": "2026-12-24T04:58:54.115081+00:00"
    },
    "facebook_story": {
     "status": "ok",
