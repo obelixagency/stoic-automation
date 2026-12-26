@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-26",
+  "posts": [
+    {
+      "slot": "morning",
+      "item_id": "MA-09-07",
+      "type": "quote_reel",
+      "how": "quote",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Most people will scroll past this. Don't.",
+      "caption": "Seneca or Marcus: who do you read more? One word.\nSave it for when you need it.\n\nMost people will scroll past this. Don't.\n\n“Wipe out imagination: check desire: extinguish appetite: keep the ruling faculty in its own power.”\n— Marcus Aurelius, Meditations 9.7\n\nFollow for real Stoic wisdom, daily.\n\n#stoicism #stoic #marcusaurelius #mindset #discipline #selfimprovement",
+      "first_comment": "Marcus Aurelius wrote this ~2,000 years ago. Does it still hold up for you? One word."
+    },
+    {
+      "slot": "midday",
+      "item_id": "SD-PM-57",
+      "type": "story_reel",
+      "how": "story",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "You needed to hear this today.",
+      "caption": "Rate how your week is going, 1 to 10.\nSave it for when you need it.\n\nYou needed to hear this today.\n\n“Zeno, the chief of our school, when he heard the news of a shipwreck, in which all his property had been lost, remarked, “Fortune bids me follow philosophy in lighter marching order.””\n— Seneca, On Peace of Mind 14 (on Zeno)\n\nSave this. You'll need it.\n\n#stoicism #stoic #seneca #discipline #motivation #mindset",
+      "first_comment": "Seneca on hardship: what's the toughest thing you've gotten through?"
+    },
+    {
+      "slot": "midday_static",
+      "item_id": "EP-FR-025",
+      "type": "quote_reel",
+      "how": "quote_or_passage",
+      "formats": [
+        "instagram_post",
+        "instagram_story",
+        "facebook_post",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": null,
+      "caption": null,
+      "first_comment": null
+    },
+    {
+      "slot": "evening",
+      "item_id": "MA-06-20",
+      "type": "passage_reel",
+      "how": "passage",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "A Roman emperor wrote this to himself. It was never meant to be read.",
+      "caption": "Who tested your patience today? One word.\nTag someone who needs this today.\n\nA Roman emperor wrote this to himself. It was never meant to be read.\n\n— Marcus Aurelius, Meditations 6.20\nFull passage in the video.\n\nWhich line hit hardest? Comment below.\n\n#stoicism #stoic #marcusaurelius #wisdom #discipline #philosophy",
+      "first_comment": "Marcus Aurelius on other people: who is the hardest person to stay calm around?"
+    }
+  ],
+  "history_rows": [
+    {
+      "date": "2026-12-26",
+      "slot": "morning",
+      "item_id": "MA-09-07",
+      "group": "MA-09-07",
+      "author": "Marcus Aurelius",
+      "hook_id": "h09",
+      "cta_id": "c04",
+      "how": "quote"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "midday",
+      "item_id": "SD-PM-57",
+      "group": "SD-PM-57",
+      "author": "Seneca",
+      "hook_id": "h14",
+      "cta_id": "c02",
+      "how": "story"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "midday_static",
+      "item_id": "EP-FR-025",
+      "group": "EP-FR-025",
+      "author": "Epictetus",
+      "hook_id": null,
+      "cta_id": null,
+      "how": "quote_or_passage"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "evening",
+      "item_id": "MA-06-20",
+      "group": "MA-06-20",
+      "author": "Marcus Aurelius",
+      "hook_id": "h01",
+      "cta_id": "c03",
+      "how": "passage"
+    }
+  ],
+  "phase": "full_library",
+  "day_n": 87
+}
