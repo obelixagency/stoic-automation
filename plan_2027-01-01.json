@@ -1,0 +1,117 @@
+{
+  "date": "2027-01-01",
+  "posts": [
+    {
+      "slot": "morning",
+      "item_id": "SE-L72-d",
+      "type": "quote_reel",
+      "how": "quote",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Most people will scroll past this. Don't.",
+      "caption": "Rate your day so far, 1 to 10.\nShare it with someone who's going through it.\n\nMost people will scroll past this. Don't.\n\n— Seneca, Letter 72.3\nFull passage in the video.\n\nFollow for real Stoic wisdom, daily.\n\n#stoicism #stoic #seneca #mindset #discipline #philosophy",
+      "first_comment": "Seneca wrote this ~2,000 years ago. Does it still hold up for you? One word."
+    },
+    {
+      "slot": "midday",
+      "item_id": "EP-DI-1.1c",
+      "type": "story_reel",
+      "how": "story",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "Read this slowly.",
+      "caption": "Rate how your week is going, 1 to 10.\nSave it for when you need it.\n\nRead this slowly.\n\n— Epictetus, Discourses 1.1\nFull passage in the video.\n\nSend this to someone who needs it today.\n\n#stoicism #stoic #epictetus #motivation #selfimprovement #philosophy",
+      "first_comment": "Epictetus on hardship: what's the toughest thing you've gotten through?"
+    },
+    {
+      "slot": "midday_static",
+      "item_id": "MA-05-20",
+      "type": "passage_reel",
+      "how": "quote_or_passage",
+      "formats": [
+        "instagram_carousel",
+        "facebook_carousel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": null,
+      "caption": null,
+      "first_comment": null
+    },
+    {
+      "slot": "evening",
+      "item_id": "MA-10-12",
+      "type": "passage_reel",
+      "how": "passage",
+      "formats": [
+        "tiktok",
+        "youtube_short",
+        "instagram_reel",
+        "facebook_reel",
+        "instagram_story",
+        "facebook_story"
+      ],
+      "recycled": false,
+      "hook": "A Roman emperor wrote this to himself. It was never meant to be read.",
+      "caption": "One word for what's on your mind right now?\nTag someone who needs this today.\n\nA Roman emperor wrote this to himself. It was never meant to be read.\n\n— Marcus Aurelius, Meditations 10.12\nFull passage in the video.\n\nSave this. You'll need it.\n\n#stoicism #stoic #marcusaurelius #selfimprovement #wisdom #mindset",
+      "first_comment": "Marcus Aurelius on worry: what's one thing you're overthinking today?"
+    }
+  ],
+  "history_rows": [
+    {
+      "date": "2027-01-01",
+      "slot": "morning",
+      "item_id": "SE-L72-d",
+      "group": "SE-L72-d",
+      "author": "Seneca",
+      "hook_id": "h09",
+      "cta_id": "c04",
+      "how": "quote"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "midday",
+      "item_id": "EP-DI-1.1c",
+      "group": "EP-DI-1.1c",
+      "author": "Epictetus",
+      "hook_id": "h10",
+      "cta_id": "c01",
+      "how": "story"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "midday_static",
+      "item_id": "MA-05-20",
+      "group": "MA-05-20",
+      "author": "Marcus Aurelius",
+      "hook_id": null,
+      "cta_id": null,
+      "how": "quote_or_passage"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "evening",
+      "item_id": "MA-10-12",
+      "group": "MA-10-12",
+      "author": "Marcus Aurelius",
+      "hook_id": "h01",
+      "cta_id": "c02",
+      "how": "passage"
+    }
+  ],
+  "phase": "full_library",
+  "day_n": 93
+}
